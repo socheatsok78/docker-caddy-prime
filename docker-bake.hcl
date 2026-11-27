@@ -1,5 +1,5 @@
 variable "CADDY_VERSION" {
-  default = "2.11.4"
+  default = "2.11.9"
 }
 
 variable "GITHUB_SHA" {

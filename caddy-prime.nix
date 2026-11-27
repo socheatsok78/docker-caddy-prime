@@ -5,7 +5,7 @@
 }:
 buildGoModule (finalAttrs: {
   pname = "caddy-prime";
-  version = "2.11.4";
+  version = "2.11.9";
 
   src = ./.;
 
@@ -14,7 +14,7 @@ buildGoModule (finalAttrs: {
     git
   ];
 
-  vendorHash = "sha256-b30B/2PDlFFSlk7tu7P925JpE06GjyG5Jc4vD9r6p/Y=";
+  vendorHash = "sha256-uy4gXcsRpijRtpSwqMCJGsXNOpnmi5Qad+bZS4vUwPE=";
 
   # See https://discourse.nixos.org/t/rethink-goproxy/23534/11
   overrideModAttrs = (
