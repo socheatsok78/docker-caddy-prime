@@ -1,8 +1,11 @@
 {
-  buildGoModule,
+  buildGo126Module,
   writableTmpDirAsHomeHook,
   git,
 }:
+let
+  buildGoModule = buildGo126Module;
+in
 buildGoModule (finalAttrs: {
   pname = "caddy-prime";
   version = "2.11.9";
